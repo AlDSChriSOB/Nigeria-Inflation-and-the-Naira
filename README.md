@@ -1,2 +1,9 @@
-# Nigeria-Inflation-and-the-Naira
-NBS consumer prices and official naira exchange rates.
+# NG13 · Nigeria inflation and naira
+
+Applied decision: help an operations or finance analyst explain which prices and exchange rates moved together before investigating procurement exposures. This is not an investment recommendation, an exchange-rate forecast, or an estimate of FX pass-through.
+
+22 reference months (January 2025–October 2026) were matched from the NBS 2024-base CPI vintage and the CBN official NFEM daily rate. October 2026 headline CPI inflation was **14.06% year over year**. The mean of 21 published official daily rates was **₦1,338.99 per US dollar**. Month-on-month CPI and official-rate changes had Pearson r = **+0.35** over 21 matched changes, not evidence of causality.
+
+Open `index.html` offline, import `observations.csv` or inspect `report.json`. To rebuild on Python 3.10+: `python -m pip install -r requirements.txt`, `python run.py`, `python -m unittest -v`. For exact vintage reference use the supplied source hashes and optional `--cpi-zip` and `--fx-json` for original files. CBN's endpoint is live and may revise past observations; the October endpoint response originally captured for the project covered 2 December 2024–2 December 2026. The report's observation cutoff is October 2026, not the fetch date.
+
+[National Bureau of Statistics CPI catalogue](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials): October 2026 bundle, release date 16 November 2026, Table1. No splice with another base. [CBN exchange rates](https://www.cbn.gov.ng/rates/exchratebycurrency.html): daily official volume-weighted NFEM rate. Monthly aggregation is the arithmetic mean of unique daily rates, not weighted by monthly trading volume. Identical same-day rates are collapsed; conflicting duplicates fail. Months with fewer than 15 published observations are unmatched. The full monthly sequence is deterministic given the same inputs. Historical CPI readings use a single later snapshot, not the releases published at each historical date, so this is intentionally not a real-time or as-of backtest.

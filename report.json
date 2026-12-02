@@ -1,0 +1,245 @@
+{
+  "sources": {
+    "cpi": {
+      "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1441",
+      "sha256": "7f0386edaf151d17785895f0f582e1b2fd8992fb03f8b7d2383afa587f375ec7",
+      "workbook": "cpi_1New_October2026.xlsx",
+      "sheet": "Table1",
+      "catalogued_release_date": "2026-11-16"
+    },
+    "fx": {
+      "url": "https://www.cbn.gov.ng/api/GetAllNFEM_Rates",
+      "sha256": "9fcebda1eb244949212b1df0c48770122a57ef379d82c98b1832fb5b438f6ef7",
+      "display_page": "https://www.cbn.gov.ng/rates/exchratebycurrency.html",
+      "column": "weightedAvgRate",
+      "minimum_daily_records_per_month": 15
+    }
+  },
+  "analysis": {
+    "matched_months": 22,
+    "months_with_mom_changes": 21,
+    "pearson_mom_descriptive": 0.3526
+  },
+  "rows": [
+    {
+      "month": "2025-01",
+      "headline_index_2024eq100": 110.68,
+      "headline_yoy_pct": 27.606151,
+      "headline_mom_pct": -2.834534,
+      "food_yoy_pct": 29.625233,
+      "nfem_ngn_per_usd": 1535.9462,
+      "nfem_daily_count": 22,
+      "nfem_mom_pct": null
+    },
+    {
+      "month": "2025-02",
+      "headline_index_2024eq100": 112.93923,
+      "headline_yoy_pct": 26.274415,
+      "headline_mom_pct": 2.041227,
+      "food_yoy_pct": 26.98238,
+      "nfem_ngn_per_usd": 1500.971125,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": -2.277103
+    },
+    {
+      "month": "2025-03",
+      "headline_index_2024eq100": 117.34,
+      "headline_yoy_pct": 27.350063,
+      "headline_mom_pct": 3.896582,
+      "food_yoy_pct": 25.219883,
+      "nfem_ngn_per_usd": 1526.369885,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": 1.692155
+    },
+    {
+      "month": "2025-04",
+      "headline_index_2024eq100": 119.52,
+      "headline_yoy_pct": 26.81593,
+      "headline_mom_pct": 1.857849,
+      "food_yoy_pct": 24.675047,
+      "nfem_ngn_per_usd": 1595.051605,
+      "nfem_daily_count": 19,
+      "nfem_mom_pct": 4.499677
+    },
+    {
+      "month": "2025-05",
+      "headline_index_2024eq100": 121.35,
+      "headline_yoy_pct": 26.061316,
+      "headline_mom_pct": 1.531124,
+      "food_yoy_pct": 24.554118,
+      "nfem_ngn_per_usd": 1595.204714,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": 0.009599
+    },
+    {
+      "month": "2025-06",
+      "headline_index_2024eq100": 123.390735,
+      "headline_yoy_pct": 25.286661,
+      "headline_mom_pct": 1.681693,
+      "food_yoy_pct": 25.407808,
+      "nfem_ngn_per_usd": 1549.794311,
+      "nfem_daily_count": 18,
+      "nfem_mom_pct": -2.846682
+    },
+    {
+      "month": "2025-07",
+      "headline_index_2024eq100": 125.85,
+      "headline_yoy_pct": 24.940533,
+      "headline_mom_pct": 1.993071,
+      "food_yoy_pct": 26.195647,
+      "nfem_ngn_per_usd": 1530.34705,
+      "nfem_daily_count": 22,
+      "nfem_mom_pct": -1.254829
+    },
+    {
+      "month": "2025-08",
+      "headline_index_2024eq100": 126.78649,
+      "headline_yoy_pct": 23.141652,
+      "headline_mom_pct": 0.744132,
+      "food_yoy_pct": 25.304828,
+      "nfem_ngn_per_usd": 1534.749838,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": 0.287699
+    },
+    {
+      "month": "2025-09",
+      "headline_index_2024eq100": 127.7,
+      "headline_yoy_pct": 20.980827,
+      "headline_mom_pct": 0.720511,
+      "food_yoy_pct": 20.161952,
+      "nfem_ngn_per_usd": 1497.789481,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": -2.408233
+    },
+    {
+      "month": "2025-10",
+      "headline_index_2024eq100": 128.89,
+      "headline_yoy_pct": 18.967917,
+      "headline_mom_pct": 0.931872,
+      "food_yoy_pct": 16.302009,
+      "nfem_ngn_per_usd": 1459.540605,
+      "nfem_daily_count": 22,
+      "nfem_mom_pct": -2.553688
+    },
+    {
+      "month": "2025-11",
+      "headline_index_2024eq100": 130.466156,
+      "headline_yoy_pct": 17.327522,
+      "headline_mom_pct": 1.222869,
+      "food_yoy_pct": 14.206094,
+      "nfem_ngn_per_usd": 1443.786645,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": -1.079378
+    },
+    {
+      "month": "2025-12",
+      "headline_index_2024eq100": 131.166592,
+      "headline_yoy_pct": 15.150552,
+      "headline_mom_pct": 0.536872,
+      "food_yoy_pct": 10.844331,
+      "nfem_ngn_per_usd": 1450.973848,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": 0.497802
+    },
+    {
+      "month": "2026-01",
+      "headline_index_2024eq100": 127.39,
+      "headline_yoy_pct": 15.097579,
+      "headline_mom_pct": -2.879233,
+      "food_yoy_pct": 8.891507,
+      "nfem_ngn_per_usd": 1416.496719,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": -2.376137
+    },
+    {
+      "month": "2026-02",
+      "headline_index_2024eq100": 129.95,
+      "headline_yoy_pct": 15.061879,
+      "headline_mom_pct": 2.009577,
+      "food_yoy_pct": 12.118032,
+      "nfem_ngn_per_usd": 1355.52863,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": -4.304146
+    },
+    {
+      "month": "2026-03",
+      "headline_index_2024eq100": 135.384561,
+      "headline_yoy_pct": 15.378013,
+      "headline_mom_pct": 4.18204,
+      "food_yoy_pct": 14.305536,
+      "nfem_ngn_per_usd": 1379.98188,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": 1.803964
+    },
+    {
+      "month": "2026-04",
+      "headline_index_2024eq100": 138.27,
+      "headline_yoy_pct": 15.687751,
+      "headline_mom_pct": 2.131291,
+      "food_yoy_pct": 16.062575,
+      "nfem_ngn_per_usd": 1361.218485,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": -1.359684
+    },
+    {
+      "month": "2026-05",
+      "headline_index_2024eq100": 140.683787,
+      "headline_yoy_pct": 15.932251,
+      "headline_mom_pct": 1.745706,
+      "food_yoy_pct": 16.959627,
+      "nfem_ngn_per_usd": 1369.995567,
+      "nfem_daily_count": 18,
+      "nfem_mom_pct": 0.644796
+    },
+    {
+      "month": "2026-06",
+      "headline_index_2024eq100": 143.02,
+      "headline_yoy_pct": 15.908216,
+      "headline_mom_pct": 1.660613,
+      "food_yoy_pct": 17.521361,
+      "nfem_ngn_per_usd": 1366.990167,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": -0.219373
+    },
+    {
+      "month": "2026-07",
+      "headline_index_2024eq100": 145.268506,
+      "headline_yoy_pct": 15.429882,
+      "headline_mom_pct": 1.572162,
+      "food_yoy_pct": 20.312446,
+      "nfem_ngn_per_usd": 1373.252317,
+      "nfem_daily_count": 23,
+      "nfem_mom_pct": 0.458098
+    },
+    {
+      "month": "2026-08",
+      "headline_index_2024eq100": 146.3,
+      "headline_yoy_pct": 15.390843,
+      "headline_mom_pct": 0.71006,
+      "food_yoy_pct": 19.567235,
+      "nfem_ngn_per_usd": 1352.97312,
+      "nfem_daily_count": 20,
+      "nfem_mom_pct": -1.476728
+    },
+    {
+      "month": "2026-09",
+      "headline_index_2024eq100": 146.382021,
+      "headline_yoy_pct": 14.629617,
+      "headline_mom_pct": 0.056064,
+      "food_yoy_pct": 19.593822,
+      "nfem_ngn_per_usd": 1327.3077,
+      "nfem_daily_count": 22,
+      "nfem_mom_pct": -1.896965
+    },
+    {
+      "month": "2026-10",
+      "headline_index_2024eq100": 147.015205,
+      "headline_yoy_pct": 14.062538,
+      "headline_mom_pct": 0.432556,
+      "food_yoy_pct": 19.131886,
+      "nfem_ngn_per_usd": 1338.988043,
+      "nfem_daily_count": 21,
+      "nfem_mom_pct": 0.880003
+    }
+  ]
+}
